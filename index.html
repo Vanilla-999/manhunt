@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Manhunt Hub</title>
+    <style>
+        body {
+            background: #111;
+            color: #eee;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 20px 0;
+            font-size: 2.5em;
+            color: #ff0000;
+            text-shadow: 2px 2px #000;
+        }
+
+        .section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 20px;
+        }
+
+        .card {
+            background: #222;
+            margin: 15px;
+            padding: 15px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.7);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .card h3 {
+            margin: 10px 0 5px 0;
+            color: #ff4500;
+        }
+
+        .card p {
+            font-size: 0.9em;
+            line-height: 1.3em;
+        }
+
+        .card button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            background: #ff0000;
+            color: #fff;
+            cursor: pointer;
+        }
+
+        /* Адаптив для телефонов */
+        @media (max-width: 600px) {
+            .section {
+                flex-direction: column;
+                align-items: center;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h1>Manhunt Hub</h1>
+
+<div class="section">
+    <div class="card">
+        <img src="https://www.reddit.com/r/ManhuntGames/comments/12ptsmy/remembering_the_time_i_got_a_scarily_accurate/?tl=ru" alt="Главный герой">
+        <h3>Джеймс Эрл Кэш</h3>
+        <p>"Никому не доверяй, а теперь иди! Беги как можно дальше!" Джеймс Эрл Кэш (англ. James Earl Cash)
+		— главный герой игры Manhunt, бывший заключенный пенитенциарной тюрьмы,
+		освобожденный от смертной казни в Карцер-Сити.</p>
+        <button>Гайд</button>
+    </div>
+
+    <div class="card">
+        <img src="https://www.reddit.com/r/GTA6/comments/1of20w9/think_there_will_be_any_reference_to_carcer_city/?tl=ru" alt="Локация">
+        <h3>Карта 1: Карцер Сити</h3>
+        <p>Карцер-Сити - это разрушенный и охваченный преступностью город, 
+		в котором проходят события игры Manhunt. 
+		В нем изображены дисфункциональные и коррумпированные полицейские силы, 
+		полностью находящиеся во власти Лайонела Старквезера.</p>
+        <button>Советы</button>
+    </div>
+
+    <div class="card">
+        <img src="https://cs2.gtaall.com/screenshots/4dc09/2020-03/original/adbaa46f98f012bd440b913a00d572b64a9f5362/782181-gta-sa-2020-03-01-13-30-45-45-result.jpg" alt="Оружие">
+        <h3>Мачете</h3>
+        <p>Оружие Синего Класса, появляющееся в Manhunt.
+		В сцене "Земли для Штурма" Мачете является основным оружием в руках "Боевых Псов".</p>
+        <button>Подробнее</button>
+    </div>
+</div>
+
+</body>
+</html>
